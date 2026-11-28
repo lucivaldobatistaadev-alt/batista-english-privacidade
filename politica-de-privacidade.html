@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — BATISTA ENGLISH PRO</title>
+  <style>
+    :root {
+      --bg: #071226;
+      --surface: #0d1d3a;
+      --card: #102447;
+      --border: rgba(56, 189, 248, 0.28);
+      --accent: #38bdf8;
+      --accent-strong: #0ea5e9;
+      --text: #f1f5f9;
+      --muted: #cbd5e1;
+      --warn-bg: rgba(250, 204, 21, 0.12);
+      --warn-border: rgba(250, 204, 21, 0.45);
+      --warn-text: #fde68a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: linear-gradient(180deg, var(--bg) 0%, #050d1c 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f274f 0%, #0a1933 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #041222;
+      background: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.18rem;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    code {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 18px 14px 44px;
+      }
+
+      header,
+      section {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Documento Oficial de Privacidade</span>
+      <h1>Política de Privacidade — BATISTA ENGLISH PRO</h1>
+      <p class="meta">
+        Aplicativo Android: <strong>BATISTA ENGLISH PRO</strong> (<code>com.aistudio.batistapro.familia</code>) • Versão de referência: <strong>1.1</strong><br />
+        Desenvolvedor / Responsável: <strong>Lucivaldo Batista</strong> — <em>[PENDENTE: confirmar pessoa física ou razão social cadastrada no Google Play Console]</em><br />
+        Contato oficial de privacidade e suporte: <a href="mailto:lucivaldobatistaadev@gmail.com" style="color: #38bdf8; text-decoration: none; font-weight: 600;">lucivaldobatistaadev@gmail.com</a><br />
+        Última atualização: <em>[PENDENTE: inserir data de publicação]</em>
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Visão Geral</h2>
+      <p>
+        Esta Política de Privacidade descreve, de forma transparente e fiel ao funcionamento técnico do aplicativo
+        <strong>BATISTA ENGLISH PRO</strong>, como as informações são tratadas durante o uso dos recursos de
+        aprendizagem de idiomas (trilhas offline CEFR A1 a C2), revisão inteligente, tradução, leitura por câmera (OCR),
+        prática de pronúncia e síntese de voz (TTS).
+      </p>
+      <p>
+        O aplicativo é distribuído gratuitamente, <strong>não exibe anúncios</strong>, não utiliza SDKs de publicidade
+        e <strong>não exige criação de conta ou login</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Dados Armazenados Localmente no Dispositivo</h2>
+      <p>
+        O BATISTA ENGLISH PRO utiliza um banco de dados local (<strong>Room / SQLite</strong>, arquivo
+        <code>batista_english_pro.db</code>) armazenado exclusivamente no dispositivo do usuário para salvar:
+      </p>
+      <ul>
+        <li><strong>Histórico de traduções e favoritos:</strong> textos traduzidos, idioma de origem/destino, data/hora, provedor utilizado (local ou online) e marcação de favoritos.</li>
+        <li><strong>Progresso de aprendizagem:</strong> registro de lições concluídas e última lição acessada nos seis cursos offline (A1, A2, B1, B2, C1 e C2 — 48 lições).</li>
+        <li><strong>Revisão inteligente:</strong> desempenho por cartão de vocabulário/flashcard (acertos, erros, sequência, intervalo espaçado e data da próxima revisão).</li>
+      </ul>
+      <p>
+        Esses registros permanecem no dispositivo e <strong>não são enviados a servidores próprios do desenvolvedor</strong>.
+        Caso o usuário tenha o Backup Automático do Android ativado nas configurações do sistema, o próprio sistema operacional
+        Android poderá incluir dados locais do aplicativo no backup vinculado à conta Google do usuário.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Permissões do Dispositivo e Uso Real</h2>
+      <ul>
+        <li>
+          <strong>Câmera (<code>CAMERA</code>) — Leitura de Textos (OCR):</strong> utilizada exclusivamente quando o usuário
+          abre o leitor OCR para capturar texto em imagens. O reconhecimento de texto ocorre localmente no dispositivo por meio
+          do <strong>Google ML Kit Text Recognition</strong>. O aplicativo não salva nem envia fotos ou vídeos para servidores
+          do desenvolvedor.
+        </li>
+        <li>
+          <strong>Microfone (<code>RECORD_AUDIO</code>) — Prática de Pronúncia e Ditado:</strong> utilizada apenas quando o
+          usuário aciona o botão de microfone para falar uma frase. A captura de voz é delegada ao serviço de reconhecimento de
+          fala do sistema Android (<code>RecognizerIntent.ACTION_RECOGNIZE_SPEECH</code>). O aplicativo recebe apenas o texto
+          transcrito para avaliação local de pronúncia ou tradução, sem gravar nem armazenar arquivos de áudio.
+        </li>
+        <li>
+          <strong>Internet e Estado da Rede (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> utilizadas
+          para verificar conectividade e permitir o recurso opcional de tradução online quando o texto não está coberto pela
+          biblioteca offline local.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Síntese de Voz (TTS) e Vozes Contextuais</h2>
+      <p>
+        A reprodução de áudio das lições, vocabulário, diálogos e traduções utiliza o motor nativo
+        <strong>Android Text-to-Speech (TTS)</strong> instalado no dispositivo, priorizando vozes <code>en-US</code> offline
+        (masculina, feminina ou padrão do sistema conforme disponibilidade real no aparelho). Nenhum áudio falado pelo motor TTS
+        é gravado ou enviado ao desenvolvedor.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Transmissão de Dados a Terceiros</h2>
+      <p>
+        O aplicativo funciona prioritariamente offline. Contudo, determinados recursos podem envolver serviços de terceiros:
+      </p>
+      <ul>
+        <li>
+          <strong>Tradução Online Opcional (MyMemory / Translated):</strong> quando o usuário escolhe o modo
+          <em>Híbrido</em> (e o texto não tem cobertura suficiente na base local) ou o modo <em>Somente Online</em>, o texto
+          informado e o par de idiomas (ex.: <code>pt|en</code>) são enviados via conexão criptografada <strong>HTTPS</strong>
+          para <code>https://api.mymemory.translated.net/</code>. O aplicativo não envia nome, e-mail, conta ou identificador
+          pessoal do usuário nessa requisição. No modo <em>Somente Offline</em>, nenhum texto é transmitido pela internet.
+        </li>
+        <li>
+          <strong>Reconhecimento de Fala do Sistema Android:</strong> ao usar o microfone, o processamento de voz segue as
+          configurações do provedor de reconhecimento de fala do aparelho (geralmente Serviços de Fala do Google), que pode
+          processar o áudio localmente ou na nuvem conforme a política do provedor do sistema.
+        </li>
+        <li>
+          <strong>Google ML Kit (OCR no dispositivo):</strong> o reconhecimento óptico é executado localmente; o componente
+          Google Play Services / ML Kit pode registrar métricas técnicas agregadas de diagnóstico/desempenho de acordo com os
+          termos do Google ML Kit.
+        </li>
+        <li>
+          <strong>Compartilhamento manual pelo usuário:</strong> ao tocar em compartilhar uma tradução ou convite, o texto é
+          enviado somente ao aplicativo escolhido explicitamente pelo usuário (como WhatsApp ou e-mail) via mecanismo padrão do
+          Android (<code>Intent.ACTION_SEND</code>).
+        </li>
+      </ul>
+      <p>
+        O aplicativo <strong>não vende dados pessoais</strong>, não possui rastreadores publicitários e não envia dados para
+        servidores próprios do desenvolvedor.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Retenção e Exclusão de Dados</h2>
+      <ul>
+        <li>
+          <strong>Exclusão no aplicativo:</strong> o usuário pode excluir itens individuais ou limpar o histórico de traduções
+          diretamente na tela <em>Histórico</em> do aplicativo.
+        </li>
+        <li>
+          <strong>Exclusão total de dados locais:</strong> o usuário pode apagar todo o banco local (histórico, favoritos,
+          progresso de lições e revisão inteligente) a qualquer momento acessando
+          <em>Configurações do Android &gt; Aplicativos &gt; Batista English Pro &gt; Armazenamento &gt; Limpar dados</em> ou
+          desinstalando o aplicativo.
+        </li>
+        <li>
+          <strong>Dados processados por terceiros (tradução online):</strong> textos eventualmente enviados ao serviço externo
+          MyMemory seguem os prazos e termos de retenção do respectivo provedor.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Privacidade de Crianças e Adolescentes</h2>
+      <p>
+        O BATISTA ENGLISH PRO é um aplicativo educacional voltado ao estudo de idiomas para uso geral e familiar, sem anúncios,
+        sem cadastro de conta e sem coleta de dados pessoais pelo desenvolvedor. Crianças devem utilizar recursos que dependem
+        de conexão com a internet sob orientação de pais ou responsáveis.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Alterações nesta Política e Contato</h2>
+      <p>
+        Esta Política de Privacidade poderá ser atualizada para refletir melhorias técnicas ou exigências legais e das diretrizes
+        do Google Play. A versão vigente estará sempre disponível no endereço público oficial abaixo.
+      </p>
+      <p>
+        Para dúvidas, solicitações ou informações relacionadas à privacidade e ao aplicativo, entre em contato diretamente
+        com o desenvolvedor <strong>Lucivaldo Batista</strong> pelo e-mail oficial:
+        <a href="mailto:lucivaldobatistaadev@gmail.com" style="color: #38bdf8; font-weight: 600;">lucivaldobatistaadev@gmail.com</a>.
+      </p>
+      <div class="notice">
+        <strong>Informações pendentes para preenchimento antes da publicação pública:</strong><br />
+        • <strong>URL HTTPS pública desta política:</strong> [PENDENTE: inserir URL HTTPS onde este HTML será hospedado]<br />
+        • <strong>Identificação legal do responsável:</strong> Lucivaldo Batista — [PENDENTE: confirmar CPF/PJ conforme conta Google Play Console]<br />
+        • <strong>Data efetiva de publicação:</strong> [PENDENTE: inserir data de publicação]
+      </div>
+    </section>
+
+    <footer>
+      BATISTA ENGLISH PRO • Autoria: Lucivaldo Batista • Política elaborada conforme o comportamento técnico real da versão 1.1.
+    </footer>
+  </main>
+</body>
+</html>
